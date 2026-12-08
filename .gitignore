@@ -1,0 +1,47 @@
+# Dependencies (reinstalled from package.json / requirements.txt)
+node_modules/
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Build output
+dist/
+build/
+out/
+target/
+*.class
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Test and coverage output
+coverage/
+.pytest_cache/
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Footage and model weights (too large for GitHub; shared separately)
+data/
+*.mp4
+*.mov
+*.avi
+*.pt
+*.pth
+*.onnx
