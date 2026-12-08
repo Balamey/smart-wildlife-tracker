@@ -245,7 +245,7 @@ We will build a small, manually labeled evaluation set from SMART Station footag
 
 - **GitHub:** https://github.com/Balamey/smart-wildlife-tracker
 - **Jira:** [SMART Wildlife Team board](https://smart-wildlife-team-wkdovbw2.atlassian.net/jira/software/projects/C4SWT/summary)
-- **Project Report:** *(TODO: link to the PDF in `/docs`)*
+- **Project Report:** https://docs.google.com/document/d/1XfEgwDFKA8Ht8xr2mbMbN-qbb_bGR-NtpCGpMvTTc7A/edit?usp=sharing
 
 ## License
 No specific license has been discussed with the team, sponsor, and advisor at this time.
